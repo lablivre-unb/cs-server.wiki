@@ -6,6 +6,6 @@
 
 **Sprint 1**
 
-- [Planejamento]()
+- [Planejamento](https://github.com/lappis-unb/cs-server/wiki/Planejamento-Sprint-1)
 
-- [Resultados]()
+- [Resultados](https://github.com/lappis-unb/cs-server/wiki/Resultados-Sprint-1)
