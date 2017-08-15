@@ -20,9 +20,9 @@ In the future, we expect to support most features that a standard learning envir
 |                    |                               |                                                      |
 
 ### Coach :trollface:
-|       Nome         |             Email              |                       GitHub                         |
-|:------------------:|:------------------------------:|:----------------------------------------------------:|
-|  Fábio Teixeira    |  [fabio1079@gmail.com]()       |  [@fabio1079](https://github.com/fabio1079)          |
+| |       Nome         |             Email              |                       GitHub                         |
+|:--:|:------------------:|:------------------------------:|:----------------------------------------------------:|
+|![fabio](https://user-images.githubusercontent.com/18387694/29332445-6baef608-81d6-11e7-8e2e-b9450d4b7445.png)|   Fábio Teixeira    |  [fabio1079@gmail.com]()       |  [@fabio1079](https://github.com/fabio1079)          |
 
 
 ### Desenvolvimento :computer:
