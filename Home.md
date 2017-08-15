@@ -22,17 +22,17 @@ In the future, we expect to support most features that a standard learning envir
 ### Coach :trollface:
 | |       Nome         |             Email              |                       GitHub                         |
 |:--:|:------------------:|:------------------------------:|:----------------------------------------------------:|
-|![fabio](https://user-images.githubusercontent.com/18387694/29332445-6baef608-81d6-11e7-8e2e-b9450d4b7445.png)|   Fábio Teixeira    |  [fabio1079@gmail.com]()       |  [@fabio1079](https://github.com/fabio1079)          |
+|![perfil_fabio](https://user-images.githubusercontent.com/18387694/29333828-aa410dca-81db-11e7-8c3f-45ca89be188c.png)|   Fábio Teixeira    |  [fabio1079@gmail.com]()       |  [@fabio1079](https://github.com/fabio1079)          |
 
 
 ### Desenvolvimento :computer:
-|       Nome         |             Email              |                       GitHub                         |
-|:------------------:|:------------------------------:|:----------------------------------------------------:|
-|  Vitor Costa       | [vitorfhcosta@gmail.com]()     |  [@vitorfhc](https://github.com/vitorfhc)            |
-|  Arthur Diniz      | [arthurbdiniz@gmail.com]()     |  [@arthurbdiniz](https://github.com/arthurbdiniz)    |
-|  Lucas Malta       | [lucas50xd@hotmail.com]()      |  [@lucasssm](https://github.com/lucasssm)            | 
-|  Victor Moura      | [victor_cmoura@hotmail.com]()  |  [@victorcmoura](https://github.com/victorcmoura)    |
-|  Clarissa Lima     | [clarissalimab08@gmail.com]()  |  [@clarissalimab](https://github.com/clarissalimab)  |
-|  João Robson       | [joaorobsonmartins@gmail.com]()|  [@joaorobson](https://github.com/joaorobson)        |
-|  Lorrany Azevedo   | [lorrany90@gmail.com]()        |  [@lorryaze](https://github.com/lorryaze)            |
+||       Nome         |             Email              |                       GitHub                         |
+|:-:|:------------------:|:------------------------------:|:----------------------------------------------------:|
+|![perfil_vitor](https://user-images.githubusercontent.com/18387694/29333762-68849ee2-81db-11e7-983d-a8ecd86e263e.png)|  Vitor Costa       | [vitorfhcosta@gmail.com]()     |  [@vitorfhc](https://github.com/vitorfhc)            |
+|![perfil_arthur](https://user-images.githubusercontent.com/18387694/29334088-98a6b44c-81dc-11e7-80af-37a2b2bd5f1f.png)|  Arthur Diniz      | [arthurbdiniz@gmail.com]()     |  [@arthurbdiniz](https://github.com/arthurbdiniz)    |
+|![perfil_lucas](https://user-images.githubusercontent.com/18387694/29334087-98889dfe-81dc-11e7-9688-1f79eb6da0a8.png)|  Lucas Malta       | [lucas50xd@hotmail.com]()      |  [@lucasssm](https://github.com/lucasssm)            | 
+|![perfil_victor](https://user-images.githubusercontent.com/18387694/29334385-9ae6c624-81dd-11e7-8029-258223631e25.png)|  Victor Moura      | [victor_cmoura@hotmail.com]()  |  [@victorcmoura](https://github.com/victorcmoura)    |
+|![perfil_clarissa](https://user-images.githubusercontent.com/18387694/29334384-9ac95936-81dd-11e7-8a09-7f4c6eb8eb79.png)|  Clarissa Lima     | [clarissalimab08@gmail.com]()  |  [@clarissalimab](https://github.com/clarissalimab)  |
+|![perfil_joao](https://user-images.githubusercontent.com/18387694/29334386-9b04f0ae-81dd-11e7-8858-16833098539e.png)|  João Robson       | [joaorobsonmartins@gmail.com]()|  [@joaorobson](https://github.com/joaorobson)        |
+
 
