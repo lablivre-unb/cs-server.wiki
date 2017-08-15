@@ -1,4 +1,3 @@
-# Instalação do ambiente do Code School
 
 **Atualize sua maquina**
 ```bash
