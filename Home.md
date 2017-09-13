@@ -7,17 +7,6 @@ In the future, we expect to support most features that a standard learning envir
 
 ## Equipe
 
-### Professor :man_teacher:
-|       Nome         |             Email             |                       GitHub                         |
-|:------------------:|:-----------------------------:|:----------------------------------------------------:|
-|                    |                               |                                                      |
-
-### Coach :trollface:
-| |       Nome         |             Email              |                       GitHub                         |
-|:--:|:------------------:|:------------------------------:|:----------------------------------------------------:|
-|![perfil_fabio](https://user-images.githubusercontent.com/18387694/29333828-aa410dca-81db-11e7-8c3f-45ca89be188c.png)|   Fábio Teixeira    |  [fabio1079@gmail.com]()       |  [@fabio1079](https://github.com/fabio1079)          |
-
-
 ### Desenvolvimento :computer:
 ||       Nome         |             Email              |                       GitHub                         |
 |:-:|:------------------:|:------------------------------:|:----------------------------------------------------:|
@@ -27,5 +16,6 @@ In the future, we expect to support most features that a standard learning envir
 |![perfil_victor](https://user-images.githubusercontent.com/18387694/29334385-9ae6c624-81dd-11e7-8029-258223631e25.png)|  Victor Moura      | [victor_cmoura@hotmail.com]()  |  [@victorcmoura](https://github.com/victorcmoura)    |
 |![perfil_clarissa](https://user-images.githubusercontent.com/18387694/29334384-9ac95936-81dd-11e7-8a09-7f4c6eb8eb79.png)|  Clarissa Lima     | [clarissalimab08@gmail.com]()  |  [@clarissalimab](https://github.com/clarissalimab)  |
 |![perfil_joao](https://user-images.githubusercontent.com/18387694/29334386-9b04f0ae-81dd-11e7-8858-16833098539e.png)|  João Robson       | [joaorobsonmartins@gmail.com]()|  [@joaorobson](https://github.com/joaorobson)        |
+|![perfil_fabio](https://user-images.githubusercontent.com/18387694/29333828-aa410dca-81db-11e7-8c3f-45ca89be188c.png)|   Fábio Teixeira :trollface:    |  [fabio1079@gmail.com]()       |  [@fabio1079](https://github.com/fabio1079)          |
 
 
